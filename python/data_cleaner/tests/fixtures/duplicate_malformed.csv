@@ -1,0 +1,8 @@
+customer_id,name,age,email
+D-001,Elena Rostova,37,elena@example.com
+D-002,Alan Turing,42,alan.turing@bletchley.org.uk
+D-001,Elena Duplicate,38,elena.dup@example.com
+  D-002 ,Alan Duplicate,42,alan.dup@example.com
+D-003,Extra Column User,29,extra@example.com,extra_field
+D-004,Missing Column User,31
+BAD ID!,Invalid Id User,30,bad.id@example.com

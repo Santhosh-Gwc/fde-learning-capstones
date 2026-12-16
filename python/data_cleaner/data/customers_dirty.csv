@@ -1,0 +1,17 @@
+customer_id,name,age,email
+  CUST-101  ,  Alice   Johnson ,29,  ALICE.JOHNSON@Example.COM 
+CUST-102,Bob Smith,34,bob.smith@company.org
+CUST-103,Dr. Clara O'Connor,41,Clara.OConnor@mail.co.uk
+CUST-104,  Liam   Patel ,24,LIAM.PATEL@GMAIL.COM
+CUST-105,Maya Lin-Torres,63,maya.lin@studio.io
+,Missing ID User,25,noid@example.com
+CUST-106,,30,noname@example.com
+CUST-107,Noah Williams,,noage@example.com
+CUST-108,Grace Kim,52,
+CUST-109,David Lee,-5,david.lee@example.com
+CUST-110,Eva Martinez,twenty-eight,eva@example.com
+CUST-111,Henry Brown,150,henry.brown@example.com
+CUST-112,Frank White,45,frank.white@invalid
+CUST-101,Alice Duplicate,29,alice.dup@example.com
+  CUST-102 ,Bob Duplicate,34,bob.dup@example.com
+CUST-113,Ivy Chen,27,ivy.chen@example.net,unexpected_extra_value

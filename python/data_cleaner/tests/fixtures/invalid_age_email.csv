@@ -1,0 +1,9 @@
+customer_id,name,age,email
+A-001,Priya Sharma,26,Priya.Sharma@Tech.IO
+A-002,Marcus Vance,55,marcus.vance@enterprise.co.uk
+A-003,Negative Age,-3,neg.age@example.com
+A-004,Zero Age,0,zero.age@example.com
+A-005,Too Old,135,too.old@example.com
+A-006,Text Age,abc,text.age@example.com
+A-007,Bad Domain,33,user@localhost
+A-008,Bad Email,29,not an email

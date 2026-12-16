@@ -1,0 +1,32 @@
+[
+  {
+    "customer_id": "CUST-101",
+    "name": "Alice Johnson",
+    "age": 29,
+    "email": "alice.johnson@example.com"
+  },
+  {
+    "customer_id": "CUST-102",
+    "name": "Bob Smith",
+    "age": 34,
+    "email": "bob.smith@company.org"
+  },
+  {
+    "customer_id": "CUST-103",
+    "name": "Dr. Clara O'Connor",
+    "age": 41,
+    "email": "clara.oconnor@mail.co.uk"
+  },
+  {
+    "customer_id": "CUST-104",
+    "name": "Liam Patel",
+    "age": 24,
+    "email": "liam.patel@gmail.com"
+  },
+  {
+    "customer_id": "CUST-105",
+    "name": "Maya Lin-Torres",
+    "age": 63,
+    "email": "maya.lin@studio.io"
+  }
+]

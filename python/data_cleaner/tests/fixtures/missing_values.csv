@@ -1,0 +1,7 @@
+customer_id,name,age,email
+M-001,  Sara   Connor ,31,SARA.CONNOR@Example.COM
+M-002,John Doe,40,john.doe@domain.org
+,No Id Customer,28,noid@example.com
+M-003,   ,35,blankname@example.com
+M-004,Missing Age,,missing.age@example.com
+M-005,Missing Email,22,
